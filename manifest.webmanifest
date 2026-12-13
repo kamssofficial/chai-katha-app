@@ -1,0 +1,11 @@
+{
+  "name": "Chai Katha",
+  "short_name": "Chai Katha",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0F3D2E",
+  "orientation": "any",
+  "icons": []
+}

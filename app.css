@@ -1,0 +1,6 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #FFFFFF; }
+#out { height: 100%; }
+.ck-splash { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+             font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.ck-splash-name { font-size: 28px; font-weight: 600; color: #0F3D2E; }
+.ck-splash-note { margin-top: 8px; font-size: 14px; color: rgba(10,10,10,0.6); }
